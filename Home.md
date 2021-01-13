@@ -7,3 +7,20 @@ Cosmo Games, es una tienda online que se dedicara principalmente a la venta de v
 Modelo E/R
 
 ![](https://raw.githubusercontent.com/JoseLuisQL/pictures/main/ER1.png)
+
+Index
+
+![](https://raw.githubusercontent.com/JoseLuisQL/pictures/main/2.png)
+
+Login
+
+![](https://raw.githubusercontent.com/JoseLuisQL/pictures/main/LOGIN1.png)
+
+Perfil Usuario
+
+![](https://raw.githubusercontent.com/JoseLuisQL/pictures/main/USUARIO.png)
+
+Perfil Administrador
+
+![](https://raw.githubusercontent.com/JoseLuisQL/pictures/main/admin.png)
+
